@@ -41,3 +41,10 @@ Evaluate model performance using appropriate ML and NLP metrics.
 Develop an interactive Streamlit dashboard.
 
 Communicate model uncertainty and limitations.
+
+
+Dataset
+To use Indiana University Data
+  -images_normalized/All Images
+  -indiana_projections.csv file
+  -indiana_reports.csv file
